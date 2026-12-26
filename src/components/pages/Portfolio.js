@@ -1,7 +1,6 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import classes from './Portfolio.module.css';
-import foodApp from '../../images/Cart screenshot.png';
 import FilmRecommend from '../../images/FilmRecommend.png';
 import animalSimulation from '../../images/animal simulation.png';
 const Portfolio = () => {
