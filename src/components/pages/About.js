@@ -3,7 +3,6 @@ import classes from './About.module.css';
 import image from '../../images/portfolio-pic2.jpeg';
 import github from '../../images/github.jpg';
 import linkedin from '../../images/linkedin.png';
-import ElvisCV from '../../images/Elvis IT Resume.pdf';
 import { Link } from 'react-router-dom';
 
 const About = () => {
