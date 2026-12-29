@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom';
 import classes from './Portfolio.module.css';
 import FilmRecommend from '../../images/FilmRecommend.png';
 import animalSimulation from '../../images/animal simulation.png';
-import investmentCalculator from '../../images/investment calculator.png';
+import investmentCalculator from '../../images/Investment calculator.png';
 const Portfolio = () => {
   return (
     <section className={classes.portfolio}>
