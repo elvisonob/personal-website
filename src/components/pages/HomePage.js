@@ -10,7 +10,7 @@ const HomePage = () => {
       <p className={classes['current-skills']}>
         HTML/CSS - JavaScript - TypeScript - React - NextJS - NodeJS - ExpressJS
         - API creation(REST & GraphQL) - OOP - Git - GitHub - SQL - NoSQL -
-        TDD(Cypress and Jest)
+        TDD(Playwright, Cypress and Jest)
       </p>
     </div>
   );
