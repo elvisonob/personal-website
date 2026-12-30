@@ -10,7 +10,7 @@ const Portfolio = () => {
       <h1 className={classes['section-title']}>Portfolio</h1>
       <div className={classes['project-container']}>
         <article className={classes.project}>
-          <h2>Investment Calculator</h2>
+          <h2>Investment Estimator</h2>
           <img src={investmentCalculator} width="100%" height="100%" alt="" />
           <Link
             to={{
